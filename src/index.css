@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base: dark background, smooth font */
+body {
+  @apply bg-netflix-black text-white antialiased;
+  font-family: 'Netflix Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Hide scrollbar for horizontal movie rows, keep scroll working */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Optional: focus visible for accessibility */
+*:focus-visible {
+  @apply outline-none ring-2 ring-netflix-red ring-offset-2 ring-offset-netflix-black;
+}
